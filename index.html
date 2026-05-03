@@ -1,0 +1,2142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Élevage Excellence – Bergers Allemands d'Exception en France</title>
+  <meta name="description" content="Élevage Excellence, éleveur passionné de bergers allemands LOF depuis 2005. Chiots socialisés, pedigree certifié, accompagnement post-adoption. Plus de 200 familles satisfaites.">
+  <meta name="keywords" content="berger allemand, élevage, chiots, LOF, SCC, France, pedigree, reproducteurs">
+  <meta property="og:title" content="Élevage Excellence – Bergers Allemands d'Exception">
+  <meta property="og:description" content="Élevage passionné de bergers allemands LOF depuis 2005. Chiots socialisés, pedigree certifié.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Élevage Excellence – Bergers Allemands d'Exception">
+  <meta name="twitter:description" content="Élevage passionné de bergers allemands LOF depuis 2005.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐕</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== CSS VARIABLES ===== */
+    :root {
+      --primary: #1a2332;
+      --secondary: #2d4a6e;
+      --accent: #c9a84c;
+      --accent-light: #e8c97a;
+      --accent-gradient: linear-gradient(135deg, #c9a84c, #e8c97a);
+      --bg: #f8f6f1;
+      --bg-dark: #1a2332;
+      --bg-card: #ffffff;
+      --text: #1a1a1a;
+      --text-light: #5a6170;
+      --text-muted: #8a8f9a;
+      --success: #2d7a4f;
+      --warning: #c97b2d;
+      --border: rgba(26, 35, 50, 0.1);
+      --shadow-sm: 0 2px 8px rgba(26,35,50,0.08), 0 1px 3px rgba(26,35,50,0.05);
+      --shadow-md: 0 8px 30px rgba(26,35,50,0.12), 0 2px 8px rgba(26,35,50,0.06);
+      --shadow-lg: 0 20px 60px rgba(26,35,50,0.18), 0 6px 20px rgba(26,35,50,0.08);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-pill: 50px;
+      --transition: 0.3s ease;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+    }
+
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; background: none; font-family: var(--font-body); }
+    ul { list-style: none; }
+    input, select, textarea {
+      font-family: var(--font-body);
+      font-size: 1rem;
+    }
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1,h2,h3,h4,h5 { font-family: var(--font-display); line-height: 1.15; }
+    h1 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 900; }
+    h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 700; }
+    h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); font-weight: 600; }
+    p { color: var(--text-light); line-height: 1.75; }
+
+    /* ===== UTILITIES ===== */
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    .section-padding { padding: 5rem 0; }
+    .text-center { text-align: center; }
+    .text-accent { color: var(--accent); }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.3rem 0.9rem;
+      background: var(--accent-gradient);
+      color: var(--primary);
+      font-size: 0.75rem; font-weight: 600;
+      border-radius: var(--radius-pill);
+      text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); border: 0;
+    }
+    .section-label {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.8rem; font-weight: 600;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    .section-title { margin-bottom: 1rem; }
+    .section-subtitle { font-size: 1.1rem; color: var(--text-light); max-width: 600px; }
+    .section-header { margin-bottom: 3rem; }
+    .section-header.text-center .section-subtitle { margin: 0 auto; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      padding: 0.8rem 2rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem; font-weight: 600;
+      transition: all var(--transition);
+      min-height: 44px;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--accent-gradient);
+      color: var(--primary);
+      box-shadow: 0 4px 15px rgba(201,168,76,0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(201,168,76,0.45);
+    }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 2px solid rgba(255,255,255,0.5);
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.8);
+    }
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+    }
+    .btn-outline-dark:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-sm { padding: 0.5rem 1.2rem; font-size: 0.85rem; }
+    .btn-full { width: 100%; }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes shimmer {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== NAVBAR ===== */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 1.2rem 0;
+      transition: all var(--transition);
+    }
+    #navbar.scrolled {
+      background: rgba(26, 35, 50, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 0.75rem 0;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1.5rem;
+    }
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.4rem; font-weight: 700;
+      color: #fff;
+      display: flex; align-items: center; gap: 0.5rem;
+      letter-spacing: -0.01em;
+    }
+    .nav-logo span { color: var(--accent); }
+    .nav-menu {
+      display: flex; align-items: center; gap: 0.25rem;
+    }
+    .nav-menu a {
+      padding: 0.5rem 0.9rem;
+      color: rgba(255,255,255,0.8);
+      font-size: 0.9rem; font-weight: 500;
+      border-radius: var(--radius-sm);
+      transition: all var(--transition);
+    }
+    .nav-menu a:hover { color: #fff; background: rgba(255,255,255,0.08); }
+    .nav-menu a.active { color: var(--accent); }
+    .nav-cta { margin-left: 0.75rem; }
+    .burger {
+      display: none;
+      flex-direction: column; justify-content: center;
+      width: 40px; height: 40px; gap: 5px;
+      padding: 8px;
+      border-radius: var(--radius-sm);
+      transition: background var(--transition);
+    }
+    .burger:hover { background: rgba(255,255,255,0.1); }
+    .burger span {
+      display: block; width: 22px; height: 2px;
+      background: #fff; border-radius: 2px;
+      transition: all var(--transition);
+      transform-origin: center;
+    }
+    .burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .burger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ===== MOBILE MENU ===== */
+    .mobile-menu {
+      display: none;
+      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      background: var(--primary);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 1.5rem;
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+    .mobile-menu.open {
+      display: flex;
+      opacity: 1;
+    }
+    .mobile-menu a {
+      font-family: var(--font-display);
+      font-size: 1.8rem; font-weight: 600;
+      color: rgba(255,255,255,0.85);
+      transition: color var(--transition);
+    }
+    .mobile-menu a:hover { color: var(--accent); }
+
+    /* ===== HERO ===== */
+    #hero {
+      min-height: 100vh;
+      background: var(--primary);
+      position: relative;
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 70% 50%, rgba(45,74,110,0.7) 0%, transparent 60%),
+        radial-gradient(ellipse at 20% 80%, rgba(201,168,76,0.12) 0%, transparent 50%),
+        linear-gradient(135deg, #0d1520 0%, #1a2332 50%, #1e3152 100%);
+    }
+    .hero-pattern {
+      position: absolute; inset: 0;
+      opacity: 0.04;
+      background-image:
+        repeating-linear-gradient(45deg, #c9a84c 0, #c9a84c 1px, transparent 0, transparent 50%);
+      background-size: 30px 30px;
+    }
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+    }
+    .hero-orb-1 {
+      width: 500px; height: 500px;
+      background: rgba(45,74,110,0.5);
+      top: -100px; right: -100px;
+      animation: float 8s ease-in-out infinite;
+    }
+    .hero-orb-2 {
+      width: 300px; height: 300px;
+      background: rgba(201,168,76,0.15);
+      bottom: 50px; left: 10%;
+      animation: float 10s ease-in-out infinite reverse;
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      padding: 8rem 0 5rem;
+      animation: fadeUp 1s ease both;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      font-size: 0.85rem; font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.1em; text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    .hero-eyebrow::before, .hero-eyebrow::after {
+      content: ''; display: block;
+      width: 30px; height: 1px;
+      background: var(--accent);
+    }
+    .hero-title {
+      color: #fff;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 1s ease 0.2s both;
+    }
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    .hero-sub {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 2.5rem;
+      animation: fadeUp 1s ease 0.35s both;
+    }
+    .hero-actions {
+      display: flex; flex-wrap: wrap; gap: 1rem;
+      animation: fadeUp 1s ease 0.5s both;
+    }
+    .hero-badge {
+      position: relative;
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      padding: 0.8rem 1.5rem;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(201,168,76,0.3);
+      border-radius: var(--radius-pill);
+      color: rgba(255,255,255,0.9);
+      font-size: 0.9rem;
+      margin-top: 2.5rem;
+      animation: fadeUp 1s ease 0.65s both;
+    }
+    .hero-badge::before {
+      content: '⭐';
+      font-size: 1rem;
+    }
+    .hero-visual {
+      display: flex; align-items: center; justify-content: center;
+      animation: fadeIn 1.2s ease 0.4s both;
+    }
+    .hero-dog-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      backdrop-filter: blur(8px);
+      text-align: center;
+      animation: float 6s ease-in-out infinite;
+    }
+    .hero-dog-avatar {
+      width: 160px; height: 160px;
+      margin: 0 auto 1.5rem;
+      background: linear-gradient(135deg, #2d4a6e 0%, #1a2332 100%);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem;
+      border: 3px solid rgba(201,168,76,0.4);
+      box-shadow: 0 0 40px rgba(201,168,76,0.15);
+    }
+    .hero-dog-name {
+      font-family: var(--font-display);
+      font-size: 1.3rem; font-weight: 700;
+      color: #fff; margin-bottom: 0.4rem;
+    }
+    .hero-dog-info { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+    .hero-stats {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 0.75rem; margin-top: 1.5rem;
+    }
+    .hero-stat {
+      background: rgba(255,255,255,0.06);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 1.4rem; font-weight: 700;
+      color: var(--accent);
+    }
+    .hero-stat-label { font-size: 0.75rem; color: rgba(255,255,255,0.5); }
+    .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+
+    /* ===== FEATURES ===== */
+    #features { background: var(--bg-card); }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+    .feature-card {
+      background: var(--bg);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      border: 1px solid var(--border);
+      transition: all var(--transition);
+      position: relative; overflow: hidden;
+    }
+    .feature-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent-gradient);
+      transform: scaleX(0);
+      transition: transform var(--transition);
+      transform-origin: left;
+    }
+    .feature-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .feature-card:hover::before { transform: scaleX(1); }
+    .feature-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .feature-card h3 { margin-bottom: 0.6rem; color: var(--primary); }
+    .feature-card p { font-size: 0.95rem; }
+
+    /* ===== ELEVAGE ===== */
+    #elevage { background: var(--primary); }
+    #elevage h2, #elevage h3 { color: #fff; }
+    #elevage p { color: rgba(255,255,255,0.65); }
+    .elevage-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .elevage-text .section-subtitle { color: rgba(255,255,255,0.65); }
+    .elevage-content p { margin-bottom: 1.25rem; }
+    .elevage-visual {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+    }
+    .elevage-img-placeholder {
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, rgba(45,74,110,0.5), rgba(26,35,50,0.8));
+      border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(201,168,76,0.15);
+    }
+    .elevage-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .elevage-tag {
+      padding: 0.4rem 1rem;
+      background: rgba(201,168,76,0.12);
+      border: 1px solid rgba(201,168,76,0.25);
+      color: var(--accent);
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem; font-weight: 500;
+    }
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
+    .stat-box {
+      text-align: center;
+      padding: 1.5rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-md);
+      transition: all var(--transition);
+    }
+    .stat-box:hover { background: rgba(201,168,76,0.08); border-color: rgba(201,168,76,0.2); }
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: 2.5rem; font-weight: 900;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+    }
+    .stat-label { font-size: 0.85rem; color: rgba(255,255,255,0.5); }
+
+    /* ===== REPRODUCTEURS ===== */
+    #reproducteurs { background: var(--bg); }
+    .repro-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .repro-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: all var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+    .repro-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .repro-header {
+      padding: 2rem;
+      display: flex; flex-direction: column; align-items: center;
+      gap: 1rem;
+      position: relative;
+    }
+    .repro-header::before {
+      content: '';
+      position: absolute; inset: 0;
+      opacity: 0.06;
+    }
+    .repro-avatar {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3.5rem;
+      border: 3px solid rgba(201,168,76,0.4);
+      position: relative; z-index: 1;
+    }
+    .repro-avatar.male { background: linear-gradient(135deg, #2d4a6e, #1a2332); }
+    .repro-avatar.female-1 { background: linear-gradient(135deg, #3d2d6e, #1a2332); }
+    .repro-avatar.female-2 { background: linear-gradient(135deg, #6e2d4a, #1a2332); }
+    .repro-header h3 { font-size: 1.3rem; text-align: center; position: relative; z-index: 1; }
+    .repro-subtitle {
+      font-size: 0.85rem; color: var(--text-muted);
+      text-align: center; position: relative; z-index: 1;
+    }
+    .repro-body { padding: 1.5rem; }
+    .repro-traits { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+    .repro-trait {
+      padding: 0.3rem 0.8rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.8rem; color: var(--text-light);
+    }
+    .repro-info { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
+    .repro-badge-row {
+      padding: 1rem 1.5rem;
+      background: linear-gradient(135deg, rgba(201,168,76,0.08), rgba(232,201,122,0.05));
+      border-top: 1px solid rgba(201,168,76,0.15);
+      display: flex; align-items: center; gap: 0.5rem;
+      font-size: 0.8rem; font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* ===== CHIOTS ===== */
+    #chiots { background: var(--bg-card); }
+    .chiots-header { margin-bottom: 2rem; }
+    .chiots-filters {
+      display: flex; gap: 0.5rem;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      padding: 0.5rem 1.3rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem; font-weight: 500;
+      border: 2px solid var(--border);
+      color: var(--text-light);
+      background: #fff;
+      transition: all var(--transition);
+      min-height: 44px;
+    }
+    .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .filter-btn.active {
+      background: var(--accent-gradient);
+      border-color: transparent;
+      color: var(--primary);
+      box-shadow: 0 4px 12px rgba(201,168,76,0.3);
+    }
+    .chiots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .chiot-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: all var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+    .chiot-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .chiot-card.hidden { display: none; }
+    .chiot-photo {
+      aspect-ratio: 4/3;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 4rem;
+      position: relative;
+    }
+    .chiot-status {
+      position: absolute; top: 1rem; right: 1rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.75rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .chiot-status.disponible { background: #d4edda; color: #155724; }
+    .chiot-status.reserve { background: #fff3cd; color: #856404; }
+    .chiot-status.vendu { background: #e8e8e8; color: #666; }
+    .chiot-body { padding: 1.5rem; }
+    .chiot-name { font-size: 1.2rem; margin-bottom: 0.25rem; }
+    .chiot-sex {
+      font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1rem;
+    }
+    .chiot-details { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .chiot-detail {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.88rem;
+    }
+    .chiot-detail-label { color: var(--text-muted); }
+    .chiot-detail-value { font-weight: 500; color: var(--text); }
+    .chiot-price {
+      font-family: var(--font-display);
+      font-size: 1.5rem; font-weight: 700;
+      color: var(--primary); margin-bottom: 0.25rem;
+    }
+    .chiot-price-note { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 1rem; }
+
+    /* ===== GALERIE ===== */
+    #galerie { background: var(--bg); }
+    .galerie-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto;
+      gap: 1rem;
+    }
+    .galerie-item {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3.5rem;
+      position: relative;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .galerie-item:nth-child(1) { grid-column: span 2; aspect-ratio: 16/9; }
+    .galerie-item:nth-child(5) { grid-column: span 2; aspect-ratio: 16/9; }
+    .galerie-overlay {
+      position: absolute; inset: 0;
+      background: rgba(26,35,50,0.75);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      opacity: 0;
+      transition: opacity var(--transition);
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    .galerie-item:hover .galerie-overlay { opacity: 1; }
+    .galerie-item:hover { transform: scale(1.02); }
+    .galerie-caption { font-size: 0.9rem; font-weight: 500; }
+    .galerie-item:nth-child(1) { background: linear-gradient(135deg, #2d4a6e, #1a3a5c); }
+    .galerie-item:nth-child(2) { background: linear-gradient(135deg, #3d2d6e, #2d1a5c); }
+    .galerie-item:nth-child(3) { background: linear-gradient(135deg, #4a3d2d, #3c2d1a); }
+    .galerie-item:nth-child(4) { background: linear-gradient(135deg, #2d4a3d, #1a3c2d); }
+    .galerie-item:nth-child(5) { background: linear-gradient(135deg, #4a2d2d, #3c1a1a); }
+    .galerie-item:nth-child(6) { background: linear-gradient(135deg, #2d3d4a, #1a2d3c); }
+    .galerie-item:nth-child(7) { background: linear-gradient(135deg, #4a4a2d, #3c3c1a); }
+    .galerie-item:nth-child(8) { background: linear-gradient(135deg, #3d4a2d, #2d3c1a); }
+    .galerie-item:nth-child(9) { background: linear-gradient(135deg, #2d2d4a, #1a1a3c); }
+
+    /* ===== TÉMOIGNAGES ===== */
+    #temoignages { background: var(--primary); }
+    #temoignages h2 { color: #fff; }
+    #temoignages .section-subtitle { color: rgba(255,255,255,0.6); }
+    .temoignages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .temoignage-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      transition: all var(--transition);
+    }
+    .temoignage-card:hover { background: rgba(255,255,255,0.08); transform: translateY(-4px); }
+    .temoignage-stars { color: var(--accent); font-size: 1.1rem; margin-bottom: 1rem; }
+    .temoignage-text {
+      color: rgba(255,255,255,0.75);
+      font-style: italic; font-size: 0.95rem;
+      line-height: 1.75; margin-bottom: 1.5rem;
+    }
+    .temoignage-author {
+      display: flex; align-items: center; gap: 1rem;
+    }
+    .author-avatar {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem;
+      background: rgba(255,255,255,0.1);
+      flex-shrink: 0;
+    }
+    .author-name {
+      font-weight: 600; color: #fff; font-size: 0.95rem;
+    }
+    .author-city { font-size: 0.82rem; color: rgba(255,255,255,0.45); }
+
+    /* ===== FAQ ===== */
+    #faq { background: var(--bg-card); }
+    .faq-list { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.75rem; }
+    .faq-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: box-shadow var(--transition);
+    }
+    .faq-item:hover { box-shadow: var(--shadow-sm); }
+    .faq-question {
+      width: 100%; padding: 1.25rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem;
+      font-size: 1rem; font-weight: 600;
+      color: var(--primary); text-align: left;
+      background: none;
+      transition: color var(--transition);
+    }
+    .faq-question:hover { color: var(--accent); }
+    .faq-icon {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: var(--accent-gradient);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--primary);
+      font-size: 1.1rem; font-weight: 700;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-answer {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      padding: 0 1.5rem;
+    }
+    .faq-item.open .faq-answer { max-height: 400px; padding: 0 1.5rem 1.5rem; }
+    .faq-answer p { font-size: 0.95rem; }
+
+    /* ===== CONTACT ===== */
+    #contact { background: var(--bg); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .contact-form-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+    }
+    .form-group { margin-bottom: 1.25rem; }
+    .form-group label {
+      display: block;
+      font-size: 0.88rem; font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 0.4rem;
+    }
+    .form-control {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem;
+      color: var(--text);
+      background: var(--bg);
+      transition: all var(--transition);
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(201,168,76,0.12);
+    }
+    .form-control::placeholder { color: var(--text-muted); }
+    textarea.form-control { resize: vertical; min-height: 130px; }
+    .form-error { font-size: 0.8rem; color: #dc3545; margin-top: 0.3rem; display: none; }
+    .form-control.invalid { border-color: #dc3545; }
+    .form-control.invalid + .form-error { display: block; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+    .contact-info-card {
+      background: var(--primary);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      color: #fff;
+    }
+    .contact-info-card h3 { color: #fff; margin-bottom: 1.5rem; }
+    .contact-item {
+      display: flex; align-items: flex-start; gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .contact-icon {
+      width: 42px; height: 42px;
+      background: rgba(255,255,255,0.08);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; flex-shrink: 0;
+    }
+    .contact-item-text strong { display: block; color: rgba(255,255,255,0.9); font-size: 0.9rem; }
+    .contact-item-text span { color: rgba(255,255,255,0.55); font-size: 0.85rem; }
+    .map-placeholder {
+      background: linear-gradient(135deg, rgba(45,74,110,0.6), rgba(26,35,50,0.9));
+      border-radius: var(--radius-md);
+      height: 200px;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 0.75rem;
+      border: 1px solid rgba(255,255,255,0.08);
+      margin-top: 1.5rem;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.9rem;
+    }
+    .map-pin { font-size: 2.5rem; }
+    .social-links { display: flex; gap: 0.75rem; margin-top: 1.5rem; }
+    .social-link {
+      width: 44px; height: 44px;
+      background: rgba(255,255,255,0.08);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      transition: all var(--transition);
+      min-height: 44px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .social-link:hover { background: var(--accent); transform: translateY(-2px); }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #0d1520;
+      color: rgba(255,255,255,0.6);
+      padding: 4rem 0 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+    .footer-brand h3 {
+      font-family: var(--font-display);
+      color: #fff; font-size: 1.4rem; margin-bottom: 0.75rem;
+    }
+    .footer-brand p { font-size: 0.88rem; line-height: 1.7; margin-bottom: 1.5rem; }
+    .footer-certs { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .cert-badge {
+      padding: 0.3rem 0.75rem;
+      background: rgba(201,168,76,0.12);
+      border: 1px solid rgba(201,168,76,0.25);
+      color: var(--accent);
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem; font-weight: 600;
+    }
+    .footer-col h4 {
+      color: #fff; font-size: 0.9rem; font-weight: 600;
+      margin-bottom: 1.25rem; letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 0.6rem; }
+    .footer-links a {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.5);
+      transition: color var(--transition);
+    }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding-top: 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+      font-size: 0.82rem;
+    }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: rgba(255,255,255,0.4); transition: color var(--transition); }
+    .footer-legal a:hover { color: rgba(255,255,255,0.7); }
+
+    /* ===== MODAL ===== */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(10,15,25,0.8);
+      backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center;
+      padding: 1rem;
+    }
+    .modal-overlay.open { display: flex; animation: fadeIn 0.25s ease; }
+    .modal {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      width: 100%; max-width: 560px;
+      max-height: 90vh; overflow-y: auto;
+      animation: scaleIn 0.3s ease;
+      box-shadow: var(--shadow-lg);
+    }
+    .modal-header {
+      padding: 1.75rem 2rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: flex-start;
+    }
+    .modal-header h3 { margin-bottom: 0.25rem; }
+    .modal-header p { font-size: 0.88rem; }
+    .modal-close {
+      width: 36px; height: 36px;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; color: var(--text-light);
+      transition: all var(--transition);
+      flex-shrink: 0;
+      margin-left: 1rem;
+    }
+    .modal-close:hover { background: #fee2e2; color: #dc2626; }
+    .modal-body { padding: 2rem; }
+    .checkbox-group {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .checkbox-group input { margin-top: 0.2rem; accent-color: var(--accent); width: 16px; height: 16px; flex-shrink: 0; }
+    .checkbox-group label { font-size: 0.88rem; color: var(--text-light); }
+    .chiot-selected {
+      background: linear-gradient(135deg, rgba(201,168,76,0.08), rgba(232,201,122,0.04));
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 1rem;
+      font-size: 0.9rem; color: var(--primary);
+      margin-bottom: 1.5rem;
+      font-weight: 500;
+    }
+
+    /* ===== TOAST ===== */
+    .toast {
+      position: fixed; bottom: 2rem; right: 2rem;
+      background: var(--primary);
+      color: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: var(--radius-md);
+      display: flex; align-items: center; gap: 0.75rem;
+      font-size: 0.95rem; font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      z-index: 3000;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      border-left: 4px solid var(--accent);
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    /* ===== BACK TO TOP ===== */
+    #back-to-top {
+      position: fixed; bottom: 2rem; left: 2rem;
+      width: 44px; height: 44px;
+      background: var(--accent-gradient);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--primary); font-size: 1.2rem;
+      box-shadow: var(--shadow-md);
+      opacity: 0; transform: translateY(20px);
+      transition: all var(--transition);
+      z-index: 999;
+    }
+    #back-to-top.visible { opacity: 1; transform: translateY(0); }
+    #back-to-top:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+
+    /* ===== DIVIDER ===== */
+    .section-divider {
+      width: 60px; height: 3px;
+      background: var(--accent-gradient);
+      border-radius: 2px;
+      margin: 1rem 0 0;
+    }
+    .text-center .section-divider { margin: 1rem auto 0; }
+    .section-divider-light { background: rgba(201,168,76,0.4); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .hero-visual { display: none; }
+      .elevage-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-menu, .nav-cta { display: none; }
+      .burger { display: flex; }
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.7rem; }
+      .galerie-grid { grid-template-columns: 1fr 1fr; }
+      .galerie-item:nth-child(1), .galerie-item:nth-child(5) { grid-column: span 1; aspect-ratio: 4/3; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .footer-legal { justify-content: center; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .hero-stats { grid-template-columns: 1fr 1fr; }
+      .section-padding { padding: 3.5rem 0; }
+    }
+    @media (max-width: 480px) {
+      .container { padding: 0 1rem; }
+      .galerie-grid { grid-template-columns: 1fr; }
+      .galerie-item:nth-child(n) { grid-column: span 1; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .chiots-filters { gap: 0.4rem; }
+      .filter-btn { padding: 0.4rem 0.9rem; font-size: 0.82rem; }
+      .toast { left: 1rem; right: 1rem; bottom: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar" role="navigation" aria-label="Navigation principale">
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo" aria-label="Élevage Excellence - Accueil">
+      🐕 Élevage <span>Excellence</span>
+    </a>
+    <ul class="nav-menu" role="list">
+      <li><a href="#hero" aria-current="page">Accueil</a></li>
+      <li><a href="#elevage">Notre Élevage</a></li>
+      <li><a href="#reproducteurs">Nos Chiens</a></li>
+      <li><a href="#chiots">Chiots Disponibles</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#chiots" class="btn btn-primary btn-sm nav-cta" aria-label="Réserver un chiot">Réserver un chiot</a>
+    <button class="burger" id="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<nav id="mobile-menu" class="mobile-menu" role="navigation" aria-label="Menu mobile">
+  <a href="#hero" class="mobile-link">Accueil</a>
+  <a href="#elevage" class="mobile-link">Notre Élevage</a>
+  <a href="#reproducteurs" class="mobile-link">Nos Chiens</a>
+  <a href="#chiots" class="mobile-link">Chiots Disponibles</a>
+  <a href="#galerie" class="mobile-link">Galerie</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+  <a href="#chiots" class="btn btn-primary" style="margin-top:1rem;">Réserver un chiot</a>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero" aria-labelledby="hero-title">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Élevage Professionnel · France</div>
+        <h1 class="hero-title" id="hero-title">
+          Des Bergers Allemands<br><em>d'Exception</em>
+        </h1>
+        <p class="hero-sub">
+          Élevage passionné depuis 2005 · LOF · Confirmés<br>
+          Chaque chiot est élevé avec amour, expertise et rigueur.
+        </p>
+        <div class="hero-actions">
+          <a href="#chiots" class="btn btn-primary">
+            🐾 Voir les chiots disponibles
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Nous contacter
+          </a>
+        </div>
+        <div class="hero-badge">
+          Plus de 200 familles satisfaites dans toute la France
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-dog-card">
+          <div class="hero-dog-avatar">🐕</div>
+          <div class="hero-dog-name">Kaiser von Excellence</div>
+          <div class="hero-dog-info">Reproducteur Champion · Mâle</div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num">A/A</span>
+              <div class="hero-stat-label">Hanche</div>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">LOF</span>
+              <div class="hero-stat-label">Certifié</div>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">IPO3</span>
+              <div class="hero-stat-label">Titre</div>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">4 ans</span>
+              <div class="hero-stat-label">Âge</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section id="features" class="section-padding" aria-labelledby="features-title">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label">Nos Engagements</span>
+      <h2 class="section-title" id="features-title">Pourquoi nous choisir ?</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle" style="margin-top:1.25rem;">
+        Chaque décision que nous prenons est guidée par l'amour du berger allemand et le respect de nos familles adoptantes.
+      </p>
+    </div>
+    <div class="features-grid">
+      <article class="feature-card reveal">
+        <span class="feature-icon" aria-hidden="true">🏆</span>
+        <h3>Pedigree LOF Certifié</h3>
+        <p>Tous nos reproducteurs sont inscrits au Livre des Origines Français, avec une généalogie documentée sur plusieurs générations. Chaque chiot reçoit son carnet LOF dès la naissance.</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon" aria-hidden="true">🩺</span>
+        <h3>Suivi Vétérinaire Complet</h3>
+        <p>Examens génétiques, radiographies de hanches (A/A), tests cardiaques et déparasitage rigoureux. Chaque chiot part avec un carnet de santé complet et ses premières vaccinations.</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon" aria-hidden="true">🎓</span>
+        <h3>Chiots Socialisés</h3>
+        <p>Dès la naissance, nos chiots sont exposés à des sons, textures et situations variées selon la méthode de socialisation précoce. Ils arrivent chez vous équilibrés et confiants.</p>
+      </article>
+      <article class="feature-card reveal">
+        <span class="feature-icon" aria-hidden="true">💛</span>
+        <h3>Accompagnement Post-Adoption</h3>
+        <p>Notre relation ne s'arrête pas à la vente. Nous vous accompagnons pour l'éducation, la nutrition et la santé de votre chien. Disponibles par téléphone et email 7j/7.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ELEVAGE ===== -->
+<section id="elevage" class="section-padding" aria-labelledby="elevage-title">
+  <div class="container">
+    <div class="elevage-grid">
+      <div class="elevage-text reveal">
+        <span class="section-label" style="color:var(--accent);">Notre Histoire</span>
+        <h2 class="section-title" id="elevage-title" style="color:#fff;">Un élevage fondé sur la passion</h2>
+        <div class="section-divider section-divider-light" style="margin-bottom:1.75rem;"></div>
+        <div class="elevage-content">
+          <p>Fondé en 2005 par Marie et Thomas Beaumont, Élevage Excellence est né d'une passion dévorante pour le berger allemand. Ce qui a commencé comme un rêve de famille s'est transformé en une référence nationale reconnue par la Société Centrale Canine.</p>
+          <p>Notre domaine de 3 hectares en Normandie offre à nos chiens un environnement idéal : vastes prairies, forêts et installations modernes. Chaque animal est traité comme un membre de la famille.</p>
+          <p>Membres actifs du Club de l'Alsacien et du SCC, nous participons régulièrement aux expositions nationales et internationales où nos reproducteurs brillent au plus haut niveau.</p>
+        </div>
+        <div class="elevage-tags" style="margin-top:1.5rem;">
+          <span class="elevage-tag">Membre SCC</span>
+          <span class="elevage-tag">Club de l'Alsacien</span>
+          <span class="elevage-tag">LOF Certifié</span>
+          <span class="elevage-tag">CSAU</span>
+          <span class="elevage-tag">Normandie, France</span>
+        </div>
+        <div class="stats-grid reveal">
+          <div class="stat-box">
+            <span class="stat-number" data-target="20">0</span>
+            <span class="stat-label">ans d'expérience</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" data-target="500">0</span>
+            <span class="stat-label">chiots placés</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" data-target="15">0</span>
+            <span class="stat-label">champions produits</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" data-target="100">0</span>
+            <span class="stat-label">% satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="elevage-visual reveal" aria-hidden="true">
+        <div class="elevage-img-placeholder">🏡</div>
+        <div class="elevage-tags" style="justify-content:center;">
+          <span class="elevage-tag">🌿 3 hectares</span>
+          <span class="elevage-tag">🏆 15 champions</span>
+          <span class="elevage-tag">❤️ Passion depuis 2005</span>
+        </div>
+        <div style="margin-top:1.5rem; padding:1.25rem; background:rgba(255,255,255,0.04); border-radius:var(--radius-sm); border:1px solid rgba(255,255,255,0.08);">
+          <p style="color:rgba(255,255,255,0.55); font-size:0.9rem; font-style:italic; line-height:1.7;">
+            "Notre philosophie : élever des bergers allemands qui excellent autant en santé et caractère qu'en morphologie. Chaque chiot que nous plaçons est un ambassadeur de la race."
+          </p>
+          <p style="color:var(--accent); font-size:0.85rem; font-weight:600; margin-top:0.75rem;">— Marie & Thomas Beaumont, Fondateurs</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REPRODUCTEURS ===== -->
+<section id="reproducteurs" class="section-padding" aria-labelledby="reproducteurs-title">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label">Nos Stars</span>
+      <h2 class="section-title" id="reproducteurs-title">Nos Reproducteurs</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle" style="margin-top:1.25rem;">
+        Sélectionnés pour leur santé parfaite, leur caractère exemplaire et leurs qualités morphologiques supérieures.
+      </p>
+    </div>
+    <div class="repro-grid">
+      <!-- Mâle -->
+      <article class="repro-card reveal">
+        <div class="repro-header" style="background:linear-gradient(135deg,rgba(45,74,110,0.15),rgba(26,35,50,0.05));">
+          <div class="repro-avatar male" aria-label="Photo de Kaiser">🐕</div>
+          <h3>Kaiser von Excellence</h3>
+          <p class="repro-subtitle">Mâle · 4 ans · Bicolore</p>
+          <span class="badge">Étalon Confirmé</span>
+        </div>
+        <div class="repro-body">
+          <div class="repro-traits">
+            <span class="repro-trait">IPO 3</span>
+            <span class="repro-trait">V-Excellent</span>
+            <span class="repro-trait">Hanche A/A</span>
+            <span class="repro-trait">Coude 0/0</span>
+            <span class="repro-trait">DM Sain</span>
+          </div>
+          <p class="repro-info">Champion Allemagne 2022, Kaiser est notre reproducteur phare. D'un caractère noble et équilibré, il transmet à ses descendants une morphologie exceptionnelle et une santé irréprochable.</p>
+        </div>
+        <div class="repro-badge-row">
+          🏆 Champion Allemagne 2022 · V-Excellent BSZS
+        </div>
+      </article>
+      <!-- Femelle 1 -->
+      <article class="repro-card reveal">
+        <div class="repro-header" style="background:linear-gradient(135deg,rgba(61,45,110,0.15),rgba(26,35,50,0.05));">
+          <div class="repro-avatar female-1" aria-label="Photo de Luna">🐕</div>
+          <h3>Luna von Excellence</h3>
+          <p class="repro-subtitle">Femelle · 3 ans · Noire</p>
+          <span class="badge">Lice Confirmée</span>
+        </div>
+        <div class="repro-body">
+          <div class="repro-traits">
+            <span class="repro-trait">BH/VT</span>
+            <span class="repro-trait">V-Excellent</span>
+            <span class="repro-trait">Hanche A/A</span>
+            <span class="repro-trait">Coude 0/0</span>
+            <span class="repro-trait">DM Sain</span>
+          </div>
+          <p class="repro-info">Fille de Champion, Luna allie beauté, équilibre et intelligence. Mère exceptionnelle, elle transmet une remarquable douceur de caractère à ses portées, idéale pour la vie de famille.</p>
+        </div>
+        <div class="repro-badge-row">
+          🥇 Championne de France Junior · SCC 2023
+        </div>
+      </article>
+      <!-- Femelle 2 -->
+      <article class="repro-card reveal">
+        <div class="repro-header" style="background:linear-gradient(135deg,rgba(110,45,74,0.15),rgba(26,35,50,0.05));">
+          <div class="repro-avatar female-2" aria-label="Photo de Stella">🐕</div>
+          <h3>Stella vom Schwarzwald</h3>
+          <p class="repro-subtitle">Femelle · 5 ans · Sable foncé</p>
+          <span class="badge">Lice Confirmée</span>
+        </div>
+        <div class="repro-body">
+          <div class="repro-traits">
+            <span class="repro-trait">IPO 1</span>
+            <span class="repro-trait">Excellent</span>
+            <span class="repro-trait">Hanche A/B</span>
+            <span class="repro-trait">Coude 0/0</span>
+            <span class="repro-trait">MDR1 N/N</span>
+          </div>
+          <p class="repro-info">Importée d'Allemagne, Stella apporte une remarquable diversité génétique à notre élevage. Ses portées sont réputées pour leur tempérament sportif et leur vivacité exceptionnelle.</p>
+        </div>
+        <div class="repro-badge-row">
+          🌟 Importée d'Allemagne · Lignée Fleischer
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHIOTS DISPONIBLES ===== -->
+<section id="chiots" class="section-padding" aria-labelledby="chiots-title">
+  <div class="container">
+    <div class="chiots-header section-header reveal">
+      <span class="section-label">À Adopter</span>
+      <h2 class="section-title" id="chiots-title">🐾 Chiots Disponibles — Portée Mai 2025</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle" style="margin-top:1.25rem;">
+        Portée de Kaiser × Luna. 6 chiots nés le 15 mars 2025, disponibles à partir du 15 mai 2025.
+      </p>
+    </div>
+    <div class="chiots-filters" role="group" aria-label="Filtrer par sexe">
+      <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous les chiots</button>
+      <button class="filter-btn" data-filter="male" aria-pressed="false">Mâles</button>
+      <button class="filter-btn" data-filter="femelle" aria-pressed="false">Femelles</button>
+    </div>
+    <div class="chiots-grid" id="chiots-grid">
+      <!-- Chiot 1 -->
+      <article class="chiot-card" data-sex="male">
+        <div class="chiot-photo" style="background:linear-gradient(135deg,#2d4a6e,#1a2d45);" aria-label="Photo de Thor">
+          <span>🐕</span>
+          <span class="chiot-status disponible">Disponible</span>
+        </div>
+        <div class="chiot-body">
+          <h3 class="chiot-name">Thor</h3>
+          <div class="chiot-sex">♂ Mâle</div>
+          <div class="chiot-details">
+            <div class="chiot-detail"><span class="chiot-detail-label">Robe</span><span class="chiot-detail-value">Bicolore classique</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Caractère</span><span class="chiot-detail-value">Dominant, sportif</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Naissance</span><span class="chiot-detail-value">15 mars 2025</span></div>
+          </div>
+          <div class="chiot-price">1 200 €</div>
+          <div class="chiot-price-note">Avec contrat de vente · LOF inclus</div>
+          <button class="btn btn-primary btn-full reserver-btn" data-chiot="Thor">Réserver ce chiot</button>
+        </div>
+      </article>
+      <!-- Chiot 2 -->
+      <article class="chiot-card" data-sex="femelle">
+        <div class="chiot-photo" style="background:linear-gradient(135deg,#4a2d6e,#2d1a45);" aria-label="Photo d'Iris">
+          <span>🐕</span>
+          <span class="chiot-status disponible">Disponible</span>
+        </div>
+        <div class="chiot-body">
+          <h3 class="chiot-name">Iris</h3>
+          <div class="chiot-sex">♀ Femelle</div>
+          <div class="chiot-details">
+            <div class="chiot-detail"><span class="chiot-detail-label">Robe</span><span class="chiot-detail-value">Noire</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Caractère</span><span class="chiot-detail-value">Équilibrée, affectueuse</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Naissance</span><span class="chiot-detail-value">15 mars 2025</span></div>
+          </div>
+          <div class="chiot-price">1 200 €</div>
+          <div class="chiot-price-note">Avec contrat de vente · LOF inclus</div>
+          <button class="btn btn-primary btn-full reserver-btn" data-chiot="Iris">Réserver ce chiot</button>
+        </div>
+      </article>
+      <!-- Chiot 3 -->
+      <article class="chiot-card" data-sex="male">
+        <div class="chiot-photo" style="background:linear-gradient(135deg,#3d4a2d,#2a3520);" aria-label="Photo d'Atlas">
+          <span>🐕</span>
+          <span class="chiot-status reserve">Réservé</span>
+        </div>
+        <div class="chiot-body">
+          <h3 class="chiot-name">Atlas</h3>
+          <div class="chiot-sex">♂ Mâle</div>
+          <div class="chiot-details">
+            <div class="chiot-detail"><span class="chiot-detail-label">Robe</span><span class="chiot-detail-value">Sable foncé</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Caractère</span><span class="chiot-detail-value">Vif, intelligent</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Naissance</span><span class="chiot-detail-value">15 mars 2025</span></div>
+          </div>
+          <div class="chiot-price">1 200 €</div>
+          <div class="chiot-price-note">Avec contrat de vente · LOF inclus</div>
+          <button class="btn btn-outline-dark btn-full" disabled aria-disabled="true">Déjà réservé</button>
+        </div>
+      </article>
+      <!-- Chiot 4 -->
+      <article class="chiot-card" data-sex="femelle">
+        <div class="chiot-photo" style="background:linear-gradient(135deg,#4a3d2d,#352c1a);" aria-label="Photo de Bella">
+          <span>🐕</span>
+          <span class="chiot-status disponible">Disponible</span>
+        </div>
+        <div class="chiot-body">
+          <h3 class="chiot-name">Bella</h3>
+          <div class="chiot-sex">♀ Femelle</div>
+          <div class="chiot-details">
+            <div class="chiot-detail"><span class="chiot-detail-label">Robe</span><span class="chiot-detail-value">Bicolore sable</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Caractère</span><span class="chiot-detail-value">Douce, jouense</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Naissance</span><span class="chiot-detail-value">15 mars 2025</span></div>
+          </div>
+          <div class="chiot-price">1 200 €</div>
+          <div class="chiot-price-note">Avec contrat de vente · LOF inclus</div>
+          <button class="btn btn-primary btn-full reserver-btn" data-chiot="Bella">Réserver ce chiot</button>
+        </div>
+      </article>
+      <!-- Chiot 5 -->
+      <article class="chiot-card" data-sex="male">
+        <div class="chiot-photo" style="background:linear-gradient(135deg,#2d3d4a,#1a2d3c);" aria-label="Photo de Zeus">
+          <span>🐕</span>
+          <span class="chiot-status vendu">Vendu</span>
+        </div>
+        <div class="chiot-body">
+          <h3 class="chiot-name">Zeus</h3>
+          <div class="chiot-sex">♂ Mâle</div>
+          <div class="chiot-details">
+            <div class="chiot-detail"><span class="chiot-detail-label">Robe</span><span class="chiot-detail-value">Noire et feu</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Caractère</span><span class="chiot-detail-value">Courageux, loyal</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Naissance</span><span class="chiot-detail-value">15 mars 2025</span></div>
+          </div>
+          <div class="chiot-price" style="color:var(--text-muted);">1 200 €</div>
+          <div class="chiot-price-note">Avec contrat de vente · LOF inclus</div>
+          <button class="btn btn-full" style="background:#e8e8e8;color:#888;" disabled aria-disabled="true">Vendu</button>
+        </div>
+      </article>
+      <!-- Chiot 6 -->
+      <article class="chiot-card" data-sex="femelle">
+        <div class="chiot-photo" style="background:linear-gradient(135deg,#4a2d3d,#351a2c);" aria-label="Photo de Nova">
+          <span>🐕</span>
+          <span class="chiot-status disponible">Disponible</span>
+        </div>
+        <div class="chiot-body">
+          <h3 class="chiot-name">Nova</h3>
+          <div class="chiot-sex">♀ Femelle</div>
+          <div class="chiot-details">
+            <div class="chiot-detail"><span class="chiot-detail-label">Robe</span><span class="chiot-detail-value">Sable clair</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Caractère</span><span class="chiot-detail-value">Curieuse, sociable</span></div>
+            <div class="chiot-detail"><span class="chiot-detail-label">Naissance</span><span class="chiot-detail-value">15 mars 2025</span></div>
+          </div>
+          <div class="chiot-price">1 200 €</div>
+          <div class="chiot-price-note">Avec contrat de vente · LOF inclus</div>
+          <button class="btn btn-primary btn-full reserver-btn" data-chiot="Nova">Réserver ce chiot</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERIE ===== -->
+<section id="galerie" class="section-padding" aria-labelledby="galerie-title">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label">En Images</span>
+      <h2 class="section-title" id="galerie-title">Notre Galerie</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle" style="margin-top:1.25rem;">
+        Un aperçu de notre quotidien, de nos champions et de nos adorables chiots.
+      </p>
+    </div>
+    <div class="galerie-grid reveal" role="list">
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : Kaiser en compétition">
+        <span aria-hidden="true">🏆</span>
+        <div class="galerie-overlay">
+          <div class="galerie-caption">Kaiser en exposition nationale</div>
+        </div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : Luna et ses chiots">
+        <span aria-hidden="true">🐕</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Luna et sa portée</div></div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : chiots en jeu">
+        <span aria-hidden="true">🐾</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Chiots en plein jeu</div></div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : domaine de l'élevage">
+        <span aria-hidden="true">🌿</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Notre domaine en Normandie</div></div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : podium d'exposition">
+        <span aria-hidden="true">🥇</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Podium exposition SCC 2024</div></div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : chiots avec les enfants">
+        <span aria-hidden="true">👶</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Socialisation avec les enfants</div></div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : entraînement sport">
+        <span aria-hidden="true">🎯</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Entraînement sport</div></div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : installations de l'élevage">
+        <span aria-hidden="true">🏡</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Nos installations modernes</div></div>
+      </div>
+      <div class="galerie-item" role="listitem" tabindex="0" aria-label="Photo : chiot premier plan">
+        <span aria-hidden="true">⭐</span>
+        <div class="galerie-overlay"><div class="galerie-caption">Un chiot exceptionnel</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TÉMOIGNAGES ===== -->
+<section id="temoignages" class="section-padding" aria-labelledby="temoignages-title">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label" style="color:var(--accent);">Avis Clients</span>
+      <h2 class="section-title" id="temoignages-title">Ce que disent nos familles</h2>
+      <div class="section-divider section-divider-light"></div>
+    </div>
+    <div class="temoignages-grid">
+      <article class="temoignage-card reveal" aria-label="Témoignage de Sophie M.">
+        <div class="temoignage-stars" aria-label="5 étoiles">⭐⭐⭐⭐⭐</div>
+        <p class="temoignage-text">
+          "Nous avons adopté notre berger allemand chez Élevage Excellence il y a deux ans et c'est la meilleure décision que nous ayons prise. Le suivi avant et après l'adoption est vraiment exceptionnel. Notre chien est parfaitement équilibré et en excellente santé."
+        </p>
+        <div class="temoignage-author">
+          <div class="author-avatar" aria-hidden="true">👩</div>
+          <div>
+            <div class="author-name">Sophie M.</div>
+            <div class="author-city">Lyon, 69</div>
+          </div>
+        </div>
+      </article>
+      <article class="temoignage-card reveal" aria-label="Témoignage de Julien & Claire D.">
+        <div class="temoignage-stars" aria-label="5 étoiles">⭐⭐⭐⭐⭐</div>
+        <p class="temoignage-text">
+          "Professionnalisme, passion et transparence. Dès notre première visite, nous avons senti que ces éleveurs aiment vraiment leurs chiens. Notre petite Kaiser est une merveille de caractère. Nous recommandons sans la moindre hésitation !"
+        </p>
+        <div class="temoignage-author">
+          <div class="author-avatar" aria-hidden="true">👨</div>
+          <div>
+            <div class="author-name">Julien & Claire D.</div>
+            <div class="author-city">Bordeaux, 33</div>
+          </div>
+        </div>
+      </article>
+      <article class="temoignage-card reveal" aria-label="Témoignage de Marc T.">
+        <div class="temoignage-stars" aria-label="5 étoiles">⭐⭐⭐⭐⭐</div>
+        <p class="temoignage-text">
+          "Éleveur sérieux, chiot parfaitement socialisé et en pleine santé. Les conseils prodigués par Marie et Thomas sont d'une qualité rare. Deux ans après, ils sont encore disponibles pour répondre à mes questions. Un élevage d'exception comme son nom l'indique."
+        </p>
+        <div class="temoignage-author">
+          <div class="author-avatar" aria-hidden="true">🧑</div>
+          <div>
+            <div class="author-name">Marc T.</div>
+            <div class="author-city">Nantes, 44</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="section-padding" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label">Questions Fréquentes</span>
+      <h2 class="section-title" id="faq-title">Toutes vos questions</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="faq-list" role="list">
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-1">
+          Quel est le prix d'un chiot berger allemand ?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-ans-1" role="region">
+          <p>Nos chiots sont proposés au prix de <strong>1 200 €</strong>, LOF inclus. Ce tarif comprend : le carnet de santé complet, les premières vaccinations (CHPP), le déparasitage, la puce électronique, le carnet LOF, le contrat de vente et notre garantie santé de 30 jours. Un acompte de 300 € est demandé à la réservation.</p>
+        </div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-2">
+          À quel âge les chiots partent-ils ?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-ans-2" role="region">
+          <p>Nos chiots partent dans leur nouvelle famille à partir de <strong>8 semaines révolues</strong>, conformément à la réglementation française (loi Avia). Cette période est cruciale pour leur développement social et comportemental. Nous vous accueillons pour une visite dès l'âge de 4 semaines.</p>
+        </div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-3">
+          Proposez-vous un transport ou une livraison des chiots ?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-ans-3" role="region">
+          <p>Nous préférons que les familles viennent chercher leur chiot à l'élevage en Normandie, pour que le chiot rencontre ses nouveaux maîtres dans un cadre serein. Nous pouvons toutefois nous coordonner pour des transports sécurisés en cas de distance importante. Contactez-nous pour discuter des modalités.</p>
+        </div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-4">
+          Quelle est la différence entre un chiot LOF et sans pedigree ?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-ans-4" role="region">
+          <p>Le <strong>LOF (Livre des Origines Français)</strong> garantit l'authenticité de la race sur au moins 3 générations, avec des parents soumis aux tests de santé obligatoires (hanche, coude, DM). Un chiot LOF peut participer aux expositions et concours officiels, et sa valeur reproductrice est reconnue. C'est une garantie de sérieux et de qualité pour l'acheteur.</p>
+        </div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-5">
+          Comment se déroule le processus de réservation ?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-ans-5" role="region">
+          <p>Le processus se fait en 4 étapes simples : <strong>1)</strong> Contactez-nous par formulaire ou téléphone. <strong>2)</strong> Échange téléphonique pour mieux vous connaître et répondre à vos questions. <strong>3)</strong> Visite à l'élevage pour rencontrer les chiots disponibles. <strong>4)</strong> Signature du contrat de vente et versement d'un acompte de 300 € pour sécuriser votre chiot.</p>
+        </div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-6">
+          Quel accompagnement proposez-vous après l'adoption ?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-ans-6" role="region">
+          <p>Notre accompagnement post-adoption est inclus dans le prix. Vous recevrez : un guide complet de 40 pages sur l'éducation et l'alimentation du berger allemand, un accès à notre groupe privé de familles adoptantes, notre disponibilité par téléphone et email pour toute question, et nos recommandations vétérinaires et éducatives personnalisées.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section-padding" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label">Nous Joindre</span>
+      <h2 class="section-title" id="contact-title">Contactez-nous</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle" style="margin-top:1.25rem;">
+        Une question sur nos chiots, nos reproducteurs ou notre élevage ? Nous vous répondons sous 24h.
+      </p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form-card reveal">
+        <h3 style="margin-bottom:1.5rem;">Envoyez-nous un message</h3>
+        <form id="contact-form" novalidate aria-label="Formulaire de contact">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-nom">Nom *</label>
+              <input type="text" id="contact-nom" name="nom" class="form-control" placeholder="Votre nom" required aria-required="true">
+              <div class="form-error" id="err-nom">Veuillez saisir votre nom</div>
+            </div>
+            <div class="form-group">
+              <label for="contact-prenom">Prénom *</label>
+              <input type="text" id="contact-prenom" name="prenom" class="form-control" placeholder="Votre prénom" required aria-required="true">
+              <div class="form-error" id="err-prenom">Veuillez saisir votre prénom</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email *</label>
+            <input type="email" id="contact-email" name="email" class="form-control" placeholder="votre@email.fr" required aria-required="true">
+            <div class="form-error" id="err-email">Veuillez saisir une adresse email valide</div>
+          </div>
+          <div class="form-group">
+            <label for="contact-tel">Téléphone</label>
+            <input type="tel" id="contact-tel" name="tel" class="form-control" placeholder="06 00 00 00 00">
+          </div>
+          <div class="form-group">
+            <label for="contact-sujet">Sujet *</label>
+            <select id="contact-sujet" name="sujet" class="form-control" required aria-required="true">
+              <option value="">— Choisissez un sujet —</option>
+              <option value="chiot">Renseignements chiots disponibles</option>
+              <option value="reservation">Réservation d'un chiot</option>
+              <option value="visite">Demande de visite</option>
+              <option value="saillie">Saillie / Reproduction</option>
+              <option value="autre">Autre question</option>
+            </select>
+            <div class="form-error" id="err-sujet">Veuillez choisir un sujet</div>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message *</label>
+            <textarea id="contact-message" name="message" class="form-control" placeholder="Votre message..." required aria-required="true"></textarea>
+            <div class="form-error" id="err-message">Veuillez écrire votre message</div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" style="font-size:1rem;">
+            ✉️ Envoyer le message
+          </button>
+        </form>
+      </div>
+      <div class="contact-info reveal">
+        <div class="contact-info-card">
+          <h3>Informations de contact</h3>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">📍</div>
+            <div class="contact-item-text">
+              <strong>Adresse</strong>
+              <span>123 Route de la Campagne<br>76000 Rouen, Normandie</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">📞</div>
+            <div class="contact-item-text">
+              <strong>Téléphone</strong>
+              <span>+33 (0)6 12 34 56 78</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">✉️</div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              <span>contact@elevage-excellence.fr</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">⏰</div>
+            <div class="contact-item-text">
+              <strong>Horaires de visite</strong>
+              <span>Lun–Sam : 9h–18h<br>Sur rendez-vous uniquement</span>
+            </div>
+          </div>
+          <div class="map-placeholder" role="img" aria-label="Plan d'accès à l'élevage">
+            <span class="map-pin" aria-hidden="true">📍</span>
+            <span>Élevage Excellence · Rouen, Normandie</span>
+            <small>Coordonnées GPS disponibles sur demande</small>
+          </div>
+          <div class="social-links" aria-label="Réseaux sociaux">
+            <a href="#" class="social-link" aria-label="Notre page Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Notre page Instagram">📸</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>🐕 Élevage Excellence</h3>
+        <p>Élevage passionné de bergers allemands d'exception depuis 2005. Chaque chiot est élevé avec amour, rigueur et professionnalisme pour rejoindre une famille digne de lui.</p>
+        <div class="footer-certs" aria-label="Certifications">
+          <span class="cert-badge">LOF</span>
+          <span class="cert-badge">SCC</span>
+          <span class="cert-badge">CSAU</span>
+          <span class="cert-badge">Club de l'Alsacien</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <nav class="footer-links" aria-label="Liens rapides">
+          <a href="#hero">Accueil</a>
+          <a href="#elevage">Notre Élevage</a>
+          <a href="#reproducteurs">Nos Chiens</a>
+          <a href="#chiots">Chiots Disponibles</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <nav class="footer-links" aria-label="Liens services">
+          <a href="#chiots">Vente de chiots LOF</a>
+          <a href="#reproducteurs">Saillie</a>
+          <a href="#faq">FAQ</a>
+          <a href="#temoignages">Témoignages</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-links">
+          <span style="color:rgba(255,255,255,0.4);">📍 Rouen, Normandie</span>
+          <span style="color:rgba(255,255,255,0.4);">📞 06 12 34 56 78</span>
+          <span style="color:rgba(255,255,255,0.4);">✉️ contact@elevage-excellence.fr</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Élevage Excellence. Tous droits réservés.</p>
+      <nav class="footer-legal" aria-label="Mentions légales">
+        <a href="#">Mentions légales</a>
+        <a href="#">CGV</a>
+        <a href="#">Politique de confidentialité</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== MODAL RÉSERVATION ===== -->
+<div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <div>
+        <h3 id="modal-title">Réserver un chiot</h3>
+        <p>Remplissez le formulaire et nous vous recontactons sous 24h.</p>
+      </div>
+      <button class="modal-close" id="modal-close" aria-label="Fermer la fenêtre">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="chiot-selected" id="chiot-selected-label" aria-live="polite">
+        🐾 Chiot sélectionné : <strong id="chiot-selected-name">—</strong>
+      </div>
+      <form id="reservation-form" novalidate aria-label="Formulaire de réservation">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-nom">Nom *</label>
+            <input type="text" id="res-nom" class="form-control" placeholder="Dupont" required aria-required="true">
+            <div class="form-error" id="err-res-nom">Champ requis</div>
+          </div>
+          <div class="form-group">
+            <label for="res-prenom">Prénom *</label>
+            <input type="text" id="res-prenom" class="form-control" placeholder="Jean" required aria-required="true">
+            <div class="form-error" id="err-res-prenom">Champ requis</div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="res-email">Email *</label>
+          <input type="email" id="res-email" class="form-control" placeholder="jean@email.fr" required aria-required="true">
+          <div class="form-error" id="err-res-email">Email invalide</div>
+        </div>
+        <div class="form-group">
+          <label for="res-tel">Téléphone *</label>
+          <input type="tel" id="res-tel" class="form-control" placeholder="06 00 00 00 00" required aria-required="true">
+          <div class="form-error" id="err-res-tel">Champ requis</div>
+        </div>
+        <div class="form-group">
+          <label for="res-message">Message</label>
+          <textarea id="res-message" class="form-control" placeholder="Parlez-nous un peu de vous, votre logement, votre expérience avec les chiens..." rows="4"></textarea>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="res-cgv" required aria-required="true">
+          <label for="res-cgv">J'accepte les <a href="#" style="color:var(--accent);">Conditions Générales de Vente</a> et la politique de confidentialité. *</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" style="font-size:1rem;">
+          🐾 Envoyer ma demande de réservation
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast" role="alert" aria-live="assertive" aria-atomic="true">
+  <span aria-hidden="true">✅</span>
+  <span id="toast-msg">Message envoyé avec succès !</span>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button id="back-to-top" aria-label="Retour en haut de page" title="Retour en haut">↑</button>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+(function() {
+  'use strict';
+
+  // ===== NAVBAR SCROLL =====
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+    document.getElementById('back-to-top').classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+
+  // ===== BURGER MENU =====
+  const burgerBtn = document.getElementById('burger-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  let menuOpen = false;
+
+  function toggleMenu(open) {
+    menuOpen = typeof open !== 'undefined' ? open : !menuOpen;
+    burgerBtn.classList.toggle('open', menuOpen);
+    burgerBtn.setAttribute('aria-expanded', menuOpen);
+    mobileMenu.classList.toggle('open', menuOpen);
+    document.body.style.overflow = menuOpen ? 'hidden' : '';
+  }
+
+  burgerBtn.addEventListener('click', () => toggleMenu());
+
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => toggleMenu(false));
+  });
+
+  // Close on escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (menuOpen) toggleMenu(false);
+      closeModal();
+    }
+  });
+
+  // ===== SMOOTH SCROLL =====
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      const href = anchor.getAttribute('href');
+      if (href === '#') return;
+      const target = document.querySelector(href);
+      if (!target) return;
+      e.preventDefault();
+      const offset = 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+
+  // ===== SCROLL REVEAL =====
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        entry.target.style.transitionDelay = (i * 0.07) + 's';
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  // ===== ANIMATED COUNTERS =====
+  function animateCounter(el, target, suffix) {
+    let start = 0;
+    const duration = 1800;
+    const step = Math.ceil(target / (duration / 16));
+    const timer = setInterval(() => {
+      start = Math.min(start + step, target);
+      el.textContent = start + (suffix || '');
+      if (start >= target) clearInterval(timer);
+    }, 16);
+  }
+
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        document.querySelectorAll('[data-target]').forEach(el => {
+          const target = parseInt(el.dataset.target, 10);
+          const suffix = el.dataset.suffix || (el.dataset.target === '100' ? '%' : '+');
+          animateCounter(el, target, suffix);
+        });
+        statsObserver.disconnect();
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const statsSection = document.querySelector('.stats-grid');
+  if (statsSection) statsObserver.observe(statsSection);
+
+  // ===== CHIOTS FILTER =====
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const chiotCards = document.querySelectorAll('.chiot-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.filter;
+      filterBtns.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+
+      chiotCards.forEach(card => {
+        if (filter === 'all' || card.dataset.sex === filter) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // ===== MODAL =====
+  const modalOverlay = document.getElementById('modal-overlay');
+  const modal = document.getElementById('modal');
+  const modalClose = document.getElementById('modal-close');
+  const chiotSelectedName = document.getElementById('chiot-selected-name');
+  let lastFocused = null;
+
+  function openModal(chiotName) {
+    lastFocused = document.activeElement;
+    chiotSelectedName.textContent = chiotName;
+    modalOverlay.style.display = 'flex';
+    requestAnimationFrame(() => {
+      modalOverlay.classList.add('open');
+      modalOverlay.setAttribute('aria-hidden', 'false');
+    });
+    document.body.style.overflow = 'hidden';
+    modalClose.focus();
+
+    // Trap focus
+    modal.addEventListener('keydown', trapFocus);
+  }
+
+  function closeModal() {
+    if (!modalOverlay.classList.contains('open')) return;
+    modalOverlay.classList.remove('open');
+    modalOverlay.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    setTimeout(() => { modalOverlay.style.display = 'none'; }, 300);
+    modal.removeEventListener('keydown', trapFocus);
+    if (lastFocused) lastFocused.focus();
+  }
+
+  function trapFocus(e) {
+    if (e.key !== 'Tab') return;
+    const focusable = modal.querySelectorAll('button, input, select, textarea, a[href], [tabindex]:not([tabindex="-1"])');
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault(); last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault(); first.focus();
+    }
+  }
+
+  document.querySelectorAll('.reserver-btn').forEach(btn => {
+    btn.addEventListener('click', () => openModal(btn.dataset.chiot));
+  });
+
+  modalClose.addEventListener('click', closeModal);
+  modalOverlay.addEventListener('click', (e) => {
+    if (e.target === modalOverlay) closeModal();
+  });
+
+  // ===== FAQ ACCORDION =====
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // ===== TOAST =====
+  function showToast(msg) {
+    const toast = document.getElementById('toast');
+    document.getElementById('toast-msg').textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 4000);
+  }
+
+  // ===== FORM VALIDATION HELPERS =====
+  function validateEmail(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  }
+
+  function markValid(input, errId) {
+    input.classList.remove('invalid');
+    if (errId) document.getElementById(errId).style.display = 'none';
+    return true;
+  }
+
+  function markInvalid(input, errId) {
+    input.classList.add('invalid');
+    if (errId) document.getElementById(errId).style.display = 'block';
+    return false;
+  }
+
+  // ===== CONTACT FORM =====
+  document.getElementById('contact-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    let valid = true;
+
+    const nom = document.getElementById('contact-nom');
+    const prenom = document.getElementById('contact-prenom');
+    const email = document.getElementById('contact-email');
+    const sujet = document.getElementById('contact-sujet');
+    const message = document.getElementById('contact-message');
+
+    if (!nom.value.trim()) valid = markInvalid(nom, 'err-nom') && valid;
+    else markValid(nom, 'err-nom');
+
+    if (!prenom.value.trim()) valid = markInvalid(prenom, 'err-prenom') && valid;
+    else markValid(prenom, 'err-prenom');
+
+    if (!validateEmail(email.value)) valid = markInvalid(email, 'err-email') && valid;
+    else markValid(email, 'err-email');
+
+    if (!sujet.value) valid = markInvalid(sujet, 'err-sujet') && valid;
+    else markValid(sujet, 'err-sujet');
+
+    if (!message.value.trim()) valid = markInvalid(message, 'err-message') && valid;
+    else markValid(message, 'err-message');
+
+    if (valid) {
+      e.target.reset();
+      showToast('✓ Message envoyé ! Nous vous recontactons sous 24h.');
+    } else {
+      const firstInvalid = e.target.querySelector('.invalid');
+      if (firstInvalid) firstInvalid.focus();
+    }
+  });
+
+  // Live validation
+  ['contact-nom', 'contact-prenom', 'contact-email', 'contact-sujet', 'contact-message'].forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('blur', () => {
+      if (el.type === 'email') {
+        if (!validateEmail(el.value)) markInvalid(el, 'err-' + id.replace('contact-', ''));
+        else markValid(el, 'err-' + id.replace('contact-', ''));
+      } else if (el.tagName === 'SELECT') {
+        if (!el.value) markInvalid(el, 'err-' + id.replace('contact-', ''));
+        else markValid(el, 'err-' + id.replace('contact-', ''));
+      } else {
+        if (!el.value.trim()) markInvalid(el, 'err-' + id.replace('contact-', ''));
+        else markValid(el, 'err-' + id.replace('contact-', ''));
+      }
+    });
+  });
+
+  // ===== RESERVATION FORM =====
+  document.getElementById('reservation-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    let valid = true;
+
+    const nom = document.getElementById('res-nom');
+    const prenom = document.getElementById('res-prenom');
+    const email = document.getElementById('res-email');
+    const tel = document.getElementById('res-tel');
+    const cgv = document.getElementById('res-cgv');
+
+    if (!nom.value.trim()) valid = markInvalid(nom, 'err-res-nom') && valid;
+    else markValid(nom, 'err-res-nom');
+
+    if (!prenom.value.trim()) valid = markInvalid(prenom, 'err-res-prenom') && valid;
+    else markValid(prenom, 'err-res-prenom');
+
+    if (!validateEmail(email.value)) valid = markInvalid(email, 'err-res-email') && valid;
+    else markValid(email, 'err-res-email');
+
+    if (!tel.value.trim()) valid = markInvalid(tel, 'err-res-tel') && valid;
+    else markValid(tel, 'err-res-tel');
+
+    if (!cgv.checked) {
+      cgv.style.outline = '2px solid #dc3545';
+      valid = false;
+    } else {
+      cgv.style.outline = '';
+    }
+
+    if (valid) {
+      const chiotName = chiotSelectedName.textContent;
+      closeModal();
+      e.target.reset();
+      showToast('🐾 Demande envoyée pour ' + chiotName + ' ! Nous vous contactons sous 24h.');
+    }
+  });
+
+  // ===== BACK TO TOP =====
+  document.getElementById('back-to-top').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ===== ACTIVE NAV LINK =====
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-menu a');
+
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+
+  sections.forEach(s => navObserver.observe(s));
+
+})();
+</script>
+</body>
+</html>
